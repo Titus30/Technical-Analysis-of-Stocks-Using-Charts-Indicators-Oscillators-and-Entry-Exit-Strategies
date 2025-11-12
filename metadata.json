@@ -1,0 +1,5 @@
+{
+  "name": "FinScop AI",
+  "description": "FinScop is a finance platform leveraging agentic-AI to analyze market data, simulate investment strategies, and provide personalized portfolio recommendations based on technical analysis.",
+  "requestFramePermissions": []
+}
